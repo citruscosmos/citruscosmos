@@ -1,0 +1,31 @@
+# Akihiko Shimizu / 清水 章彦
+
+[日本語](https://github.com/citruscosmos/citruscosmos/blob/main/README.md) | English
+
+I am an embedded, measurement and ROS 2 engineer in Japan. I spent about ten years developing the engine section of multifunction printers and copiers, then about ten years on automotive ECUs for ADAS (advanced driver-assistance systems), before going freelance. I also run Citrus Cosmos LLC.
+
+## Main fields
+
+- **Embedded**: engine section of multifunction printers and copiers, automotive ECUs for ADAS, microcontroller firmware, embedded Linux
+- **Measurement**: GNSS and inertial measurement data, time synchronization (PTP, PPS)
+- **ROS 2**: node development, analysis of recorded data (rosbag / MCAP)
+
+## Current work and published projects
+
+### AI agents
+
+- [abw](https://github.com/citruscosmos/abw) — A workspace for handing work over to AI agents. It keeps the background, decisions and progress of each job, so work can be picked up again at any time.
+- [my-voice-input](https://github.com/citruscosmos/my-voice-input) — A Japanese dictation app that types only your enrolled voice. I made it for talking to AI agents. Speech recognition runs on the local CPU alone, and neither audio nor text leaves the PC (prototype for Windows).
+- [amcp](https://github.com/citruscosmos/amcp) — A proposed protocol for recording work done with AI as intent, evidence, delta and insight, with a CLI for keeping the records (early stage).
+
+### Efficiency for small businesses
+
+As someone who runs a small company, I also work on ways to lighten the paperwork of small businesses and freelancers. As part of this, I am building a system on top of abw (above) that automates back-office work. I am trying it out in my own company first and improving it as I go.
+
+### Embedded
+
+- [tiny_pps](https://github.com/citruscosmos/tiny_pps) — An earlier prototype of a small adjustable power supply using USB PD PPS: firmware, wiring diagram and 3D-printed case.
+
+## Contact
+
+For work inquiries, email akihiko.shimizu@citruscosmos.jp. For bugs and questions about a repository, please open an issue there. Issues in English are welcome.
