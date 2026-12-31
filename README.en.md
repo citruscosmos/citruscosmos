@@ -2,13 +2,13 @@
 
 [日本語](https://github.com/citruscosmos/citruscosmos/blob/main/README.md) | English
 
-I am an embedded, measurement and ROS 2 engineer in Japan. I spent about ten years developing the engine section of multifunction printers and copiers, then about ten years on automotive ECUs for ADAS (advanced driver-assistance systems), before going freelance. I also run Citrus Cosmos LLC.
+I am an embedded, automotive and measurement engineer in Japan. I spent about ten years developing the engine section of multifunction printers and copiers, then about ten years on automotive ECUs for ADAS (advanced driver-assistance systems), before going freelance. I now run Citrus Cosmos LLC, a one-engineer company.
 
 ## Main fields
 
-- **Embedded**: engine section of multifunction printers and copiers, automotive ECUs for ADAS, microcontroller firmware, embedded Linux
-- **Measurement**: GNSS and inertial measurement data, time synchronization (PTP, PPS)
-- **ROS 2**: node development, analysis of recorded data (rosbag / MCAP)
+- **Embedded**: engine section of multifunction printers and copiers, microcontroller firmware, embedded Linux
+- **Automotive**: ECUs for ADAS
+- **Measurement**: GNSS and inertial measurement data, time synchronization (PTP, PPS), analysis of recorded data (such as ROS 2 rosbag / MCAP)
 
 ## Current work and published projects
 
