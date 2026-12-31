@@ -8,7 +8,7 @@ I am an embedded, automotive and measurement engineer in Japan. I spent about te
 
 - **Embedded**: engine section of multifunction printers and copiers, microcontroller firmware, embedded Linux
 - **Automotive**: ECUs for ADAS
-- **Measurement**: GNSS and inertial measurement data, time synchronization (PTP, PPS), analysis of recorded data (such as ROS 2 rosbag / MCAP)
+- **Measurement**: GNSS and inertial measurement data, time synchronization (PTP, PPS), analysis of recorded data (such as ROS 2 rosbag)
 
 ## Current work and published projects
 
