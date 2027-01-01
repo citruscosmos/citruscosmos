@@ -2,7 +2,7 @@
 
 [日本語](https://github.com/citruscosmos/citruscosmos/blob/main/README.md) | English
 
-I am an embedded, automotive and measurement engineer in Japan. I spent about ten years developing the engine section of multifunction printers and copiers, then about ten years on automotive ECUs for ADAS (advanced driver-assistance systems), before going freelance. I now run Citrus Cosmos LLC, a one-engineer company.
+I am an embedded, automotive and measurement engineer in Japan. I spent about ten years developing the engine section of multifunction printers and copiers, then about nine years on automotive ECUs for ADAS (advanced driver-assistance systems), before going freelance. I now run Citrus Cosmos LLC, a one-engineer company.
 
 ## Main fields
 
