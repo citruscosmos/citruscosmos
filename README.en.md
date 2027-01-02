@@ -15,6 +15,7 @@ I am an embedded, automotive and measurement engineer in Japan. I spent about te
 ### AI agents
 
 - [abw](https://github.com/citruscosmos/abw) — A workspace for handing work over to AI agents. It keeps the background, decisions and progress of each job, so work can be picked up again at any time.
+- [abw-memory](https://github.com/citruscosmos/abw-memory) — A tool that keeps what was decided, when and why in Markdown, drawn from finished work and GitHub discussions, so that AI agents can look it up. Each record holds the text itself along with where it came from (a URL or file path), so it stays readable even if the original is gone. I am building it as the memory part of abw, but it also works on its own. Search and import run on the local CPU, and the records never leave the PC.
 - [my-voice-input](https://github.com/citruscosmos/my-voice-input) — A Japanese dictation app that types only your enrolled voice. I made it for talking to AI agents. Speech recognition runs on the local CPU alone, and neither audio nor text leaves the PC (prototype for Windows).
 - [amcp](https://github.com/citruscosmos/amcp) — A proposed protocol for recording work done with AI as intent, evidence, delta and insight, with a CLI for keeping the records (early stage).
 

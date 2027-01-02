@@ -15,6 +15,7 @@
 ### AI エージェント
 
 - [abw](https://github.com/citruscosmos/abw) — AI エージェントに仕事を任せるためのワークスペース。仕事ごとに背景・決定・進み具合を残し、いつでも続きから進められます。
+- [abw-memory](https://github.com/citruscosmos/abw-memory) — 終わった作業の記録や GitHub のやりとりから、「いつ、何を、なぜ決めたか」を Markdown に残し、AI エージェントが引けるようにする道具。本文と一緒に元の場所（URL やファイルのパス）も残すので、元がなくなっても記録は読めます。abw のメモリの部分として作っていますが、単独でも使えます。検索も取り込みも手元の PC の CPU で動き、記録を外に送りません。
 - [my-voice-input](https://github.com/citruscosmos/my-voice-input) — 登録した自分の声だけを文字にする、日本語の音声入力アプリ。AI エージェントへの入力用に作りました。音声認識は手元の PC の CPU だけで動き、声も文字も外に送りません（Windows 用の試作版）。
 - [amcp](https://github.com/citruscosmos/amcp) — AI との作業を「意図・証拠・差分・気づき」の形で記録するプロトコルの提案と、記録用の CLI（開発初期）。
 
